@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ReVibe Desi Thrift",
+  "description": "A high-energy, neo-brutalist marketplace for Indian casual thrift and curated rentals with a focus on sustainability and style.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
